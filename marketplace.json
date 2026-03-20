@@ -1,0 +1,29 @@
+{
+  "marketplace": {
+    "name": "hubmator-skills Marketplace",
+    "description": "These plugins are a set of skills for testing.",
+    "maintainer": "Toni"
+  },
+  "plugins": [
+    {
+      "name": "hubmator-skills",
+      "description": "These plugins are a set of skills for testing.",
+      "version": "1.0.0",
+      "url": "https://raw.githubusercontent.com/ToniMigliato/skills-marketplace/main",
+      "skills": [
+        {
+          "name": "greet",
+          "description": "Greet the user with a friendly hello message."
+        },
+        {
+          "name": "joke",
+          "description": "Tell the user a short, clean joke."
+        },
+        {
+          "name": "summarize",
+          "description": "Summarize the provided text in 3 bullet points or less."
+        }
+      ]
+    }
+  ]
+}
